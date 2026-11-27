@@ -1,0 +1,11 @@
+{
+  "theme": "obsidian",
+  "cssTheme": "Minimal",
+  "accentColor": "#00F0FF",
+  "enabledCssSnippets": [
+    "neural"
+  ],
+  "baseFontSize": 15,
+  "translucency": true,
+  "showRibbon": true
+}

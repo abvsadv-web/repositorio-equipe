@@ -1,0 +1,68 @@
+/* ===== CÉREBRO · MODO REDE NEURAL ===== */
+.theme-dark {
+  --neon-1: #00f0ff;  --neon-2: #ff2bd6;  --neon-3: #b6ff00;  --neon-4: #ffd400;
+  --background-primary: #030308;
+  --background-primary-alt: #06060f;
+  --background-secondary: #05050c;
+  --background-secondary-alt: #08081a;
+  --background-modifier-border: rgba(0, 240, 255, .14);
+  --text-normal: #d7e9ff;
+  --text-muted: #6f86a8;
+  --text-faint: #3c4a63;
+  --text-accent: var(--neon-1);
+  --interactive-accent: var(--neon-1);
+  --link-color: var(--neon-1);
+  --link-color-hover: var(--neon-2);
+  --font-text-theme: "SF Mono", Menlo, "JetBrains Mono", monospace;
+  --font-interface-theme: "SF Mono", Menlo, monospace;
+  --h1-color: var(--neon-1); --h2-color: var(--neon-2); --h3-color: var(--neon-3);
+  /* gráfico */
+  --graph-line: rgba(0, 240, 255, .22);
+  --graph-node: #9fefff;
+  --graph-node-focused: #ffffff;
+  --graph-node-unresolved: #3c4a63;
+  --graph-text: #9fb8d6;
+}
+/* títulos com brilho */
+.theme-dark .markdown-rendered h1, .theme-dark .cm-header-1 { text-shadow: 0 0 6px var(--neon-1), 0 0 18px rgba(0,240,255,.55); letter-spacing: .06em; text-transform: uppercase; }
+.theme-dark .markdown-rendered h2, .theme-dark .cm-header-2 { text-shadow: 0 0 8px rgba(255,43,214,.7); letter-spacing: .04em; }
+.theme-dark .markdown-rendered h3 { text-shadow: 0 0 6px rgba(182,255,0,.6); }
+/* links elétricos */
+.theme-dark .markdown-rendered a.internal-link { text-decoration: none; border-bottom: 1px dashed rgba(0,240,255,.5); transition: all .15s; }
+.theme-dark .markdown-rendered a.internal-link:hover { color: var(--neon-2); text-shadow: 0 0 8px var(--neon-2); border-bottom-color: var(--neon-2); }
+/* tabelas tipo painel */
+.theme-dark .markdown-rendered table { border: 1px solid rgba(0,240,255,.25); box-shadow: 0 0 18px rgba(0,240,255,.08) inset; }
+.theme-dark .markdown-rendered th { background: rgba(0,240,255,.08); color: var(--neon-1); text-transform: uppercase; font-size: .8em; letter-spacing: .08em; }
+.theme-dark .markdown-rendered tr:hover td { background: rgba(255,43,214,.06); }
+/* citações viram terminal */
+.theme-dark .markdown-rendered blockquote { border-left: 2px solid var(--neon-2); background: linear-gradient(90deg, rgba(255,43,214,.08), transparent); box-shadow: -4px 0 14px -6px var(--neon-2); }
+.theme-dark .markdown-rendered code { color: var(--neon-3); background: rgba(182,255,0,.07); border: 1px solid rgba(182,255,0,.2); }
+/* ===== GRÁFICO: brilho, grade e varredura ===== */
+.theme-dark .workspace-leaf-content[data-type="graph"] .view-content,
+.theme-dark .workspace-leaf-content[data-type="localgraph"] .view-content {
+  background:
+    radial-gradient(ellipse at center, rgba(0,240,255,.07) 0%, rgba(3,3,8,0) 60%),
+    linear-gradient(rgba(0,240,255,.035) 1px, transparent 1px) 0 0/40px 40px,
+    linear-gradient(90deg, rgba(0,240,255,.035) 1px, transparent 1px) 0 0/40px 40px,
+    #020205;
+}
+.theme-dark .graph-view canvas, .theme-dark .view-content canvas {
+  filter: drop-shadow(0 0 3px rgba(0,240,255,.9)) drop-shadow(0 0 10px rgba(255,43,214,.45)) saturate(1.5);
+}
+.theme-dark .workspace-leaf-content[data-type="graph"] .view-content::after {
+  content: ""; position: absolute; inset: 0; pointer-events: none; z-index: 5;
+  background: repeating-linear-gradient(0deg, rgba(0,0,0,.18) 0 1px, transparent 1px 3px);
+  mix-blend-mode: multiply;
+}
+.theme-dark .workspace-leaf-content[data-type="graph"] .view-content::before {
+  content: "◉ CÉREBRO // REDE NEURAL ATIVA"; position: absolute; top: 14px; left: 18px; z-index: 6; pointer-events: none;
+  font: 600 12px "SF Mono", Menlo, monospace; letter-spacing: .25em; color: var(--neon-1);
+  text-shadow: 0 0 8px var(--neon-1); animation: cerebro-pulso 2.4s ease-in-out infinite;
+}
+@keyframes cerebro-pulso { 0%,100% { opacity: 1 } 50% { opacity: .35 } }
+/* barra lateral e abas */
+.theme-dark .workspace-tab-header.is-active { box-shadow: 0 -2px 0 var(--neon-1) inset; color: var(--neon-1); }
+.theme-dark .nav-file-title.is-active { color: var(--neon-1); background: rgba(0,240,255,.08); text-shadow: 0 0 6px rgba(0,240,255,.6); }
+.theme-dark .status-bar { color: var(--neon-1); border-top: 1px solid rgba(0,240,255,.2); }
+/* nota HUD (cerebro/README) */
+.hud .markdown-rendered, .markdown-rendered.hud { border: 1px solid rgba(0,240,255,.25); box-shadow: 0 0 40px rgba(0,240,255,.08) inset; }

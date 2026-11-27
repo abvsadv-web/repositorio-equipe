@@ -1,0 +1,11 @@
+{
+  "userIgnoreFilters": [
+    "venv/",
+    "automacoes/testes/",
+    "tributario/leis/textos/"
+  ],
+  "alwaysUpdateLinks": true,
+  "newLinkFormat": "relative",
+  "useMarkdownLinks": true,
+  "showUnsupportedFiles": false
+}

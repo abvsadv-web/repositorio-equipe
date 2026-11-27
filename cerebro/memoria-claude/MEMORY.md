@@ -1,0 +1,8 @@
+- [Peças no timbrado e padrão](pecas-timbrado-padrao.md) — toda minuta sai no timbrado oficial do Drive com a formatação das petições reais
+- [Dr. Alex (usuário)](usuario-alex.md) — sócio, pede curto, quer recomendação, rubber duck e peças no timbrado
+- [Peças no Drive do cliente](pecas-no-drive-cliente.md) — toda peça sobe ao Drive dentro da pasta do cliente em CLIENTES
+- [Integração ADVBOX](advbox-integracao.md) — token no .env (não sobrescrever), venv, IDs propostos, pendências
+- [Tributário: contratada e procuração](tributario-contratada-alex.md) — contrato no CNPJ da sociedade do Alex (MA); e-CAC no CPF dele, 1 ano
+- [Dívida ativa via dados abertos](divida-ativa-dados-abertos.md) — ADVBOX API + base PGFN, sem captcha; rodada de 23/11/2026
+- [Tributário: kit de lançamento](tributario-kit-lancamento.md) — preços (parecer R$ 497, fixo 12x SM, êxito 20%), pasta do kit no Drive, modelos 16-18, pendências
+- [Jurisprudências.ai (MCP)](jurisprudencias-ai.md) — busca de jurisprudência por tribunal; plano grátis 5 buscas/dia; chave só local + config/.env

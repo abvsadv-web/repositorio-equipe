@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node scripts/validate_palette.js \"#2D4F8A,#B07F2A\" --mode light)",
+      "Bash(node scripts/validate_palette.js \"#8EAAE0,#D9A94E\" --mode dark)",
+      "Bash(venv/bin/python -W ignore automacoes/controladoria/intimacoes.py --arquivo automacoes/testes/fixture_djen.json)",
+      "Bash(open \"/Applications/automacoes/automa-es/dados/pecas/sormanne/RESPOSTA À ACUSAÇÃO - SORMANNE BRANCO OLIVEIRA - 0816332-59.2025.8.10.0040 - 2026-11-16.docx\")"
+    ]
+  }
+}
